@@ -1,0 +1,162 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('your-hero-image.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+   
+    margin-bottom: 10px;
+    font-weight: 1000;
+}
+
+.hero p {
+    font-size: 1.2rem;
+}
+
+/* Service Box Styling */
+.service-box {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+    transition: transform 0.3s ease-in-out;
+}
+
+.service-box:hover {
+    transform: translateY(-10px);
+}
+
+/* Footer Styling */
+footer {
+    background-color: #343a40;
+    color: white;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 767px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+}
+
+/* Larger Screen */
+@media (min-width: 768px) {
+    .service-box {
+        padding: 30px;
+    }
+}
+.text-center {
+    background-color: rgb(231, 231, 224);
+    color: #FFC300;
+    display: flow-root;
+    font-weight: 600;
+} 
+/* Animation h1 */
+.animated-text {
+    font-size: 2em;
+    font-weight: bold;
+    color: #3498db;
+    animation: colorChange 2s ease-in-out infinite;
+}
+
+@keyframes colorChange {
+    0%, 100% {
+        color: #d8ca00;
+        transform: scale(1);
+    }
+    40% {
+        color: #ff00e6;
+        transform: scale(1.2);
+    }
+    75% {
+        color: #00ff11;
+        transform: scale(1.2);
+    }
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    font-weight: 900;
+    color: rgb(115, 114, 114);
+    
+    @import url('https://fonts.googleapis.com/css2?family=Arima:wght@100..700&family=Concert+One&family=Rakkas&family=Yeseva+One&display=swap');
+    font-family: "Rakkas", serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.logo-icon {
+    width: 30px; /* Adjust size as needed */
+    height: auto;
+    margin-right: 8px; /* Space between logo and text */
+}
+
+.image-content img{
+    width: 33%;
+    height: 400px;
+    margin-left: 67%;
+    margin-top: -32%;
+   
+   
+}
+.text-content {
+    flex: 1 1 60%;
+    padding: 30px;
+    text-decoration-line: solid 2px rgb(33, 251, 33),underline;
+  }
+  .text-content p {
+    color: #555;
+    line-height: 1.7;
+    font-size: 1em;
+    padding-right: 40%;
+  }
+  .text-content h1{
+    
+@import url('https://fonts.googleapis.com/css2?family=Arima:wght@100..700&family=Concert+One&family=Rakkas&display=swap');
+        
+    text-decoration:  solid 4px rgb(249, 255, 61) underline;
+    font-family: "Concert One", serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 1.5rem;
+    margin-left: 25%;
+    
+   
+  
+  }
+  .text-content p{
+    
+        font-family: "Concert One", serif;
+        font-weight: 550;
+       
+      
+  }
+.navbar-nav {
+    margin-right: 150px;
+    display:inline-flexbox;
+}
+
+
